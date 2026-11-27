@@ -1,3 +1,6 @@
+> [!NOTE]
+> Dieses Projekt wird in [fox34/piphone-fetap-rs](https://github.com/fox34/piphone-fetap-rs) weitergeführt.
+
 # FeTAp611-VoIP-Tischtelefon auf Basis eines Raspberry Pi Zero 2 W
 
 Komponenten:
